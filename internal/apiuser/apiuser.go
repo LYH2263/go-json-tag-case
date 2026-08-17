@@ -1,5 +1,5 @@
 package apiuser
 
 type User struct {
-	ID string `json:"UserID"` // BUG: wrong tag
+	ID string `json:"user_id"`
 }
